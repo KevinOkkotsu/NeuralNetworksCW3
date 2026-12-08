@@ -81,6 +81,7 @@ NB1_LAYER_STATS = 'results/nb1_layer_stats.csv'
 NB1_FACTOR_CHECK = 'results/nb1_factor_check.csv'
 NB1_LR_SWEEP = 'results/nb1_lr_sweep.csv'
 NB1_BASELINE = 'results/nb1_baseline.csv'
+NB1_BASELINE_CURVES = 'results/nb1_baseline_curves.csv'   # per-epoch learning curves (QUICK mode redraws them)
 NB1_SETTINGS = 'results/nb1_settings.json'   # includes the learning rate chosen for He
 
 NB2_LR_SWEEP = 'results/nb2_lr_sweep.csv'    # every (depth, width, c, lr) on the tuning seed
