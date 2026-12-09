@@ -1,9 +1,9 @@
 """
 utils.py - supporting code shared by NB1, NB2 and NB3.
 
-Only "plumbing" lives here: loading the data, building the network and the
-training loop (all taken from lab notebook 10.2). The code that matters for our
-question - how the weights are initialised and how we measure the signal in
+files is for: loading the data, building the network and the
+training loop. The code that matters for our question - how the 
+weights are initialised and how we measure the signal in
 each layer - is written out in the notebooks themselves.
 """
 import numpy as np
